@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at center, #1a1b26 0%, #010409 100%);
+  font-family: "Outfit", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.contaner {
+  background-color: rgba(13, 17, 23, 0.8);
+  backdrop-filter: blur(10px);
+  color: #f0f6fc;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  border-radius: 24px;
+  padding: 40px;
+  border: 1px solid rgba(228, 77, 38, 0.2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  color: #e44d26;
+  font-size: 3rem;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(228, 77, 38, 0.4);
+  margin-bottom: 20px;
+}
+
+hr {
+  border: none;
+  border-top: solid rgba(48, 54, 61, 0.5) 1px;
+  width: 60%;
+  margin: 20px auto;
+}
+
+img {
+  width: 180px;
+  height: 180px;
+  border-radius: 20px;
+  margin: 30px auto;
+  box-shadow: 0 0 30px rgba(228, 77, 38, 0.2);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+img:hover {
+  transform: scale(1.05) rotate(2deg);
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #8b949e;
+  margin: 20px 0;
+}
+
+ul {
+  list-style: none;
+  text-align: left;
+  margin: 30px 0;
+}
+
+ul li {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #c9d1d9;
+}
+
+ul li strong {
+  color: #8b949e;
+  font-weight: 400;
+}
+
+ul li span {
+  color: #e44d26;
+  font-weight: 700;
+  float: right;
+}
+
+.bold {
+  font-weight: 700;
+  color: #e44d26;
+}
+
+.p_link {
+  margin-top: 30px;
+}
+
+.p_link a {
+  text-decoration: none;
+  color: #e44d26;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid rgba(228, 77, 38, 0.3);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.p_link a:hover {
+  background-color: #e44d26;
+  color: #ffffff;
+  border-color: #e44d26;
+  box-shadow: 0 0 20px rgba(228, 77, 38, 0.4);
+}
+
+.p_link a::after {
+  content: "→";
+  transition: transform 0.3s ease;
+}
+
+.p_link a:hover::after {
+  transform: translateX(5px);
+}
